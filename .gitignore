@@ -1,0 +1,61 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.fvm/
+.idea/
+.metadata
+.packages
+.pub/
+.pub-cache/
+build/
+coverage/
+android/.gradle/
+android/app/debug/
+android/app/profile/
+android/app/release/
+ios/Flutter/.last_build_id
+linux/flutter/ephemeral/
+macos/Flutter/ephemeral/
+windows/flutter/ephemeral/
+
+# IDE / OS
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Env and secrets
+.env
+.env.*
+!.env.example
+env.local
+env.local.*
+!env.local.example
+
+# Supabase secrets and local containers
+supabase/.branches
+supabase/.temp
+supabase/config.toml.local
+supabase/.env
+
+# Firebase / Google service credentials
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+serviceAccountKey.json
+*firebase*secret*
+*google*oauth*secret*
+*supabase*service*role*
+*.p12
+*.pem
+*.jks
+*.keystore
+
+# Generated outputs
+*.lock
+!.gitignore
+!pubspec.lock
